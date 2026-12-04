@@ -29,7 +29,7 @@ public class Catagories {
 	private String catagoryName;
 	@ManyToOne
 	@JoinColumn(name="department_id")
-	private Departments department;
+	private Departments departments;
 	private Integer salHours;
 	
 	private Boolean isActive;
