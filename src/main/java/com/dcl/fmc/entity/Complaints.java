@@ -41,7 +41,7 @@ private Catagories catagory;
 
 @ManyToOne
 @JoinColumn(name="department_id")
-private Departments depatrments;
+private Departments departments;
 
 @ManyToOne
 @JoinColumn(name="area_id")
